@@ -1,0 +1,56 @@
+{
+ "events": [
+  {
+   "id": 104,
+   "slug": "sample-town-examplefield-fc",
+   "customId": "AbC",
+   "startTimestamp": 1790000000,
+   "status": {
+    "code": 0,
+    "type": "notstarted"
+   },
+   "winnerCode": null,
+   "roundInfo": {
+    "round": 4
+   },
+   "season": {
+    "id": 900,
+    "year": "26/27",
+    "name": "Example League 26/27"
+   },
+   "tournament": {
+    "name": "Example League",
+    "category": {
+     "sport": {
+      "slug": "football"
+     }
+    },
+    "uniqueTournament": {
+     "id": 9001,
+     "name": "Example League"
+    }
+   },
+   "homeTeam": {
+    "id": 2,
+    "name": "Sample Town",
+    "slug": "sample-town",
+    "shortName": "Sample Town"
+   },
+   "awayTeam": {
+    "id": 1,
+    "name": "Examplefield FC",
+    "slug": "examplefield-fc",
+    "shortName": "Examplefield FC"
+   },
+   "homeScore": {},
+   "awayScore": {},
+   "venue": {
+    "name": "Example Park"
+   },
+   "referee": {
+    "name": "Sam Whistle"
+   }
+  }
+ ],
+ "hasNextPage": false
+}

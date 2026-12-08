@@ -1,0 +1,14 @@
+{
+ "seasons": [
+  {
+   "id": 900,
+   "name": "Example League 26/27",
+   "year": "26/27"
+  },
+  {
+   "id": 800,
+   "name": "Example League 25/26",
+   "year": "25/26"
+  }
+ ]
+}

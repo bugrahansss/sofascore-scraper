@@ -1,0 +1,19 @@
+{
+ "currentRound": {
+  "round": 3
+ },
+ "rounds": [
+  {
+   "round": 1
+  },
+  {
+   "round": 2
+  },
+  {
+   "round": 3
+  },
+  {
+   "round": 4
+  }
+ ]
+}

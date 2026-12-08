@@ -1,0 +1,119 @@
+{
+ "events": [
+  {
+   "id": 102,
+   "slug": "demo-united-examplefield-fc",
+   "customId": "AbC",
+   "startTimestamp": 1790000000,
+   "status": {
+    "code": 100,
+    "type": "finished"
+   },
+   "winnerCode": 3,
+   "roundInfo": {
+    "round": 3
+   },
+   "season": {
+    "id": 900,
+    "year": "26/27",
+    "name": "Example League 26/27"
+   },
+   "tournament": {
+    "name": "Example League",
+    "category": {
+     "sport": {
+      "slug": "football"
+     }
+    },
+    "uniqueTournament": {
+     "id": 9001,
+     "name": "Example League"
+    }
+   },
+   "homeTeam": {
+    "id": 3,
+    "name": "Demo United",
+    "slug": "demo-united",
+    "shortName": "Demo United"
+   },
+   "awayTeam": {
+    "id": 1,
+    "name": "Examplefield FC",
+    "slug": "examplefield-fc",
+    "shortName": "Examplefield FC"
+   },
+   "homeScore": {
+    "current": 0,
+    "period1": 0
+   },
+   "awayScore": {
+    "current": 0,
+    "period1": 0
+   },
+   "venue": {
+    "name": "Example Park"
+   },
+   "referee": {
+    "name": "Sam Whistle"
+   }
+  },
+  {
+   "id": 103,
+   "slug": "sample-town-demo-united",
+   "customId": "AbC",
+   "startTimestamp": 1790000000,
+   "status": {
+    "code": 100,
+    "type": "finished"
+   },
+   "winnerCode": 2,
+   "roundInfo": {
+    "round": 2
+   },
+   "season": {
+    "id": 900,
+    "year": "26/27",
+    "name": "Example League 26/27"
+   },
+   "tournament": {
+    "name": "Example League",
+    "category": {
+     "sport": {
+      "slug": "football"
+     }
+    },
+    "uniqueTournament": {
+     "id": 9001,
+     "name": "Example League"
+    }
+   },
+   "homeTeam": {
+    "id": 2,
+    "name": "Sample Town",
+    "slug": "sample-town",
+    "shortName": "Sample Town"
+   },
+   "awayTeam": {
+    "id": 3,
+    "name": "Demo United",
+    "slug": "demo-united",
+    "shortName": "Demo United"
+   },
+   "homeScore": {
+    "current": 1,
+    "period1": 0
+   },
+   "awayScore": {
+    "current": 3,
+    "period1": 2
+   },
+   "venue": {
+    "name": "Example Park"
+   },
+   "referee": {
+    "name": "Sam Whistle"
+   }
+  }
+ ],
+ "hasNextPage": false
+}

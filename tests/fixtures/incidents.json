@@ -1,0 +1,66 @@
+{
+ "incidents": [
+  {
+   "incidentType": "period",
+   "text": "FT",
+   "time": 90,
+   "addedTime": 999,
+   "homeScore": 2,
+   "awayScore": 1
+  },
+  {
+   "incidentType": "goal",
+   "incidentClass": "penalty",
+   "time": 90,
+   "addedTime": 3,
+   "isHome": true,
+   "homeScore": 2,
+   "awayScore": 1,
+   "player": {
+    "name": "Alex Example"
+   }
+  },
+  {
+   "incidentType": "substitution",
+   "time": 70,
+   "isHome": false,
+   "playerIn": {
+    "name": "Robin Sample"
+   }
+  },
+  {
+   "incidentType": "card",
+   "incidentClass": "yellow",
+   "time": 55,
+   "isHome": false,
+   "player": {
+    "name": "Casey Demo"
+   }
+  },
+  {
+   "incidentType": "goal",
+   "incidentClass": "regular",
+   "time": 48,
+   "isHome": false,
+   "homeScore": 1,
+   "awayScore": 1,
+   "player": {
+    "name": "Jordan Test"
+   }
+  },
+  {
+   "incidentType": "goal",
+   "incidentClass": "regular",
+   "time": 12,
+   "isHome": true,
+   "homeScore": 1,
+   "awayScore": 0,
+   "player": {
+    "name": "Alex Example"
+   },
+   "assist1": {
+    "name": "Morgan Mock"
+   }
+  }
+ ]
+}
