@@ -71,7 +71,7 @@ sofascore-scraper match "https://www.sofascore.com/football/match/arsenal-totten
 sofascore-scraper match 16363708 --incidents
 ```
 
-Without `--rounds`, `matches` pages through the finished matches (cups have no rounds). `--stats` adds about 120 statistics columns to each finished match.
+Without `--rounds`, `matches` pages through the finished matches (cups have no rounds). `--stats` adds 50+ statistics (about 120 home/away columns) to each finished match.
 
 ### Output
 
